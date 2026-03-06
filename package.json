@@ -1,0 +1,22 @@
+{
+	"name": "api-framework-node",
+	"version": "0.1.0",
+	"description": "Template de framework HTTP em Node.js + TypeScript para iniciar APIs rapidamente",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"start": "node index.ts",
+		"client:get-product": "node client.js getProduct",
+		"format": "prettier . --write",
+		"format:check": "prettier . --check"
+	},
+	"dependencies": {
+		"@types/node": "^25.3.2"
+	},
+	"devDependencies": {
+		"prettier": "^3.8.1"
+	},
+	"engines": {
+		"node": ">=24"
+	}
+}
